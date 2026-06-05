@@ -1,0 +1,40 @@
+══════════════════════════════════════════════════════════════
+  COMO COLOCAR NA SUA ÁREA DE TRABALHO (Windows/Mac)
+══════════════════════════════════════════════════════════════
+
+O agente na nuvem NÃO consegue gravar direto no seu PC.
+Os arquivos estão AQUI no projeto Cursor. Siga um destes jeitos:
+
+──────────────────────────────────────────────────────────────
+OPÇÃO 1 — Mais fácil (ZIP)
+──────────────────────────────────────────────────────────────
+1. No Cursor, abra a pasta do projeto (barra lateral esquerda)
+2. Entre em: COPIE_PARA_SUA_AREA_DE_TRABALHO
+3. Clique com o botão direito em:
+      HB20-Clip-Difusor-IMPRIMIR.zip
+4. Escolha "Download" / "Baixar" / "Reveal in Finder"
+5. Extraia o ZIP na sua Área de Trabalho
+
+──────────────────────────────────────────────────────────────
+OPÇÃO 2 — Arquivo STL direto
+──────────────────────────────────────────────────────────────
+1. Abra a pasta COPIE_PARA_SUA_AREA_DE_TRABALHO
+2. Baixe: hb20_clip_kit_4x.stl  (4 peças de uma vez)
+3. Salve na Área de Trabalho
+4. Abra no Cura da Ender 3 V3 SE
+
+──────────────────────────────────────────────────────────────
+OPÇÃO 3 — GitHub
+──────────────────────────────────────────────────────────────
+Baixe o ZIP do repositório / Pull Request #1 na branch:
+  cursor/hb20-vent-clip-3d-04b8
+Pasta: hb20-vent-clip/
+
+──────────────────────────────────────────────────────────────
+ARQUIVO PARA IMPRIMIR
+──────────────────────────────────────────────────────────────
+  hb20_clip_kit_4x.stl   ← use este na Ender 3 V3 SE (PLA)
+
+Configurações: veja ENDER3_V3_SE_PLA.txt
+
+══════════════════════════════════════════════════════════════
