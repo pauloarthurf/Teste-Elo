@@ -1,47 +1,48 @@
-# Clip direcionador do difusor — Hyundai HB20
+# Clip direcionador difusor — Hyundai HB20
 
-Modelo 3D paramétrico do **clip direcionador de ar** do painel HB20 / HB20S (2012–2019), compatível com peça de reposição ~30×30 mm (ref. **974901S001SDH**).
+Modelo 3D baseado em:
+- Ref. OEM **974901S001SDH** / DF140
+- Medida comercial **30×30 mm** (Autorizada Peças, Center Parts)
+- Fotos e anatomia do clip (face 30×23 mm, espessura 7 mm, canal palheta ~2 mm)
+- Palhetas automotivas PP: **1,8–2,2 mm** (faixa típica Hyundai/Kia)
 
-## Arquivos
+## Arquivos STL
 
-| Arquivo | Descrição |
-|---------|-----------|
-| `hb20_clip_difusor.scad` | Fonte OpenSCAD (editável no Customizer) |
-| `hb20_clip_difusor.stl` | Versão padrão (lado direito / espelho no fatiador) |
-| `hb20_clip_difusor_esquerdo.stl` | Versão espelhada (`mirror_x=true`) |
-| `gerar_stl.sh` | Regenera os dois STL |
+| Arquivo | Uso |
+|---------|-----|
+| `hb20_clip_difusor.stl` | 1 peça — lado direito |
+| `hb20_clip_difusor_esquerdo.stl` | 1 peça — espelhada |
+| `hb20_clip_kit_4x.stl` | 4 peças na mesma placa (Ender 220×220) |
 
-## Impressão 3D
+## Ender 3 V3 SE — PLA
 
-1. **Material:** PETG ou ABS (evite PLA comum — calor do painel deforma).
-2. **Orientação:** deite a peça de lado (eixo **Y** = profundidade), face de pegada para cima se possível.
-3. **Camadas:** 0,2 mm; preenchimento 30–40 %; 3 perímetros.
-4. **Suportes:** geralmente **não** são necessários; ative só se o garfo superior falhar.
-5. **Quantidade:** o carro usa **4 clips** (2 centrais + 2 laterais). Imprima 2× cada variante ou espelhe no fatiador.
+| Parâmetro | Valor |
+|-----------|--------|
+| Material | PLA |
+| Bico | 0,4 mm |
+| Camada | 0,2 mm |
+| Preenchimento | 35 % |
+| Perímetros | 3 |
+| Suporte | Não (imprimir **deitado**, eixo Y para cima) |
+| Temperatura bico | 200–210 °C |
+| Mesa | 60 °C |
+| Velocidade | 50 mm/s externo, 80 mm/s interno |
+| Brim | 4–6 mm (opcional, melhora aderência) |
 
-### Ajuste de encaixe
+**Orientação:** deite a peça com a **face de pegada** (pinos) para **cima** ou para a mesa — ambos funcionam; para cima preserva melhor os pinos.
 
-Abra `hb20_clip_difusor.scad` no OpenSCAD e altere:
+**Aviso PLA:** no verão o calor do painel pode amolecer o PLA. Se deformar, reimprima em PETG (mesmas configurações, 230 °C / 80 °C mesa).
 
-- `slat_gap` — espessura do canal (padrão **2,25 mm**). Se ficar folgado, diminua 0,1 mm; se não encaixar, aumente.
-- `snap_ridge` — trava interna (padrão **0,3 mm**).
+## Ajuste fino
 
-Regenere: `./gerar_stl.sh`
+No OpenSCAD (`hb20_clip_difusor.scad`):
+- `slat_gap` — padrão **2,05 mm** (apertado: 1,95 | folgado: 2,15)
+- `snap_bead` — trava interna (padrão 0,28)
 
-## Instalação no carro
+Regenerar: `./gerar_stl.sh`
 
-1. Deslize o clip pela **palheta horizontal central** do difusor.
-2. O **garfo superior** deve abraçar a palheta vertical de trás.
-3. Empurre até o clique das abas inferiores.
+## Instalação
 
-## Editar o modelo
-
-```bash
-sudo apt install openscad   # se necessário
-openscad hb20_clip_difusor.scad
-./gerar_stl.sh
-```
-
-## Licença
-
-Modelo criado para uso pessoal / reposição. Não é peça oficial Hyundai.
+1. Encaixe por baixo na **palheta horizontal central** do difusor.
+2. Deslize até o **garfo superior** pegar na palheta vertical.
+3. O carro usa **4 clips** (centrais + laterais).
