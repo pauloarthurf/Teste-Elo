@@ -1,0 +1,46 @@
+═══════════════════════════════════════════════════════
+  ENDER 3 V3 SE — Clip HB20 em PLA
+═══════════════════════════════════════════════════════
+
+ARQUIVO RECOMENDADO: hb20_clip_kit_4x.stl
+(imprime as 4 peças de uma vez na placa 220×220)
+
+OU use hb20_clip_difusor.stl + hb20_clip_difusor_esquerdo.stl
+(2 de cada = 4 clips no carro)
+
+───────────────────────────────────────────────────────
+CURA / SLICER
+───────────────────────────────────────────────────────
+Material .............. PLA
+Temperatura bico ...... 200 °C (primeira camada 205)
+Mesa .................. 60 °C
+Altura camada ......... 0,20 mm
+Preenchimento ......... 35 %
+Paredes ............... 3 linhas (1,2 mm)
+Suporte ............... DESLIGADO
+Adesão ................ Brim 5 mm (recomendado)
+
+ORIENTAÇÃO
+  • Deite a peça (maior face apoiada na mesa)
+  • Face com pinos de pegada pode ficar para CIMA
+    (melhor definição dos pinos) ou para baixo (mais fácil)
+
+VELOCIDADE (padrão Ender 3 V3 SE)
+  • Impressão: 50 mm/s
+  • Primeira camada: 20 mm/s
+  • Parede externa: 25 mm/s
+
+TEMPO ESTIMADO (kit 4x): ~1h30 – 2h
+
+───────────────────────────────────────────────────────
+PÓS-IMPRESSÃO
+───────────────────────────────────────────────────────
+1. Remova brim com estilete
+2. Teste encaixe em UMA palheta antes de imprimir as 4
+3. Se apertado: aumente slat_gap no .scad para 2,10
+4. Se folgado: diminua para 2,00
+
+AVISO: PLA pode amolecer com sol forte no painel.
+       Se isso acontecer, use PETG (bico 230 °C, mesa 80 °C).
+
+═══════════════════════════════════════════════════════
